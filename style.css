@@ -64,10 +64,22 @@ p { margin: .5em 0; }
 }
 .menu a:hover { background: rgba(255, 213, 74, .25); color: var(--gold); }
 .lang select {
-  font: 700 14px var(--body); color: var(--text);
-  background: var(--surface); border: 2px solid var(--outline); border-radius: 999px;
-  padding: 6px 10px; min-height: 36px;
+  -webkit-appearance: none; appearance: none;
+  font: 700 14px var(--body); color: var(--text); line-height: 1.2;
+  /* 브라우저 기본 화살표 대신 CSS로 그린 꺾쇠(#977) */
+  background:
+    linear-gradient(45deg, transparent 50%, var(--outline) 50%) calc(100% - 17px) 52% / 6px 6px no-repeat,
+    linear-gradient(135deg, var(--outline) 50%, transparent 50%) calc(100% - 11px) 52% / 6px 6px no-repeat,
+    var(--surface);
+  border: 2px solid var(--outline); border-radius: 999px;
+  box-shadow: 0 2px 0 rgba(43, 26, 12, .35);
+  padding: 6px 32px 6px 14px; min-height: 36px; cursor: pointer;
 }
+.lang select:hover { background-color: #fff; }
+/* 고른 뒤 초점 고리가 알약 밖에 겹쳐 남지 않게: 키보드로 왔을 때만 알약 모양 고리 */
+.lang select:focus { outline: none; }
+.lang select:focus-visible { outline: none; box-shadow: 0 0 0 3px var(--gold); }
+.lang select option { color: var(--text); background: var(--surface); }
 @media (min-width: 760px) {
   .menu { order: 0; width: auto; gap: 6px; }
   .menu a { flex: none; padding: 6px 14px; font-size: 15px; }

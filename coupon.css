@@ -1,0 +1,40 @@
+/* 웹 쿠폰 페이지(#1077). 바탕 · 위 메뉴 · 패널 · 카드 · 버튼은 style.css를 그대로 쓴다. */
+.coupon { max-width: 560px; margin: 0 auto; padding: 8px 8px 24px; }
+.coupon .panel { margin: 20px 0; }
+.coupon h1 {
+  text-align: center; font-size: clamp(26px, 7vw, 34px); color: var(--wood-dark);
+  margin: 6px 0 14px;
+}
+
+.coupon-form label { display: block; font: 700 15px var(--body); color: var(--sub); margin-bottom: 6px; }
+.coupon-row { display: flex; gap: 8px; align-items: stretch; }
+.coupon-row input {
+  flex: 1; min-width: 0; min-height: 52px; padding: 0 12px;
+  font: 700 20px/1 var(--body); letter-spacing: .06em; text-transform: uppercase; color: var(--text);
+  background: #fff; border: 2px solid var(--line); border-radius: 10px;
+}
+.coupon-row input::placeholder { text-transform: none; letter-spacing: 0; font-weight: 400; color: #b49c7c; }
+.coupon-row input:focus { outline: none; border-color: var(--primary); box-shadow: 0 0 0 3px rgba(23, 120, 106, .2); }
+.coupon-row .btn { min-width: 96px; font-size: 19px; }
+.coupon-row .btn:disabled { opacity: .6; cursor: default; }
+
+.coupon-msg { margin: 10px 2px 2px; min-height: 1.6em; color: var(--sub); font-size: 15px; }
+.coupon-msg.ok { color: var(--primary); font-weight: 700; }
+.coupon-msg.bad { color: #C0392B; font-weight: 700; }
+
+.coupon-closed p { margin: 2px 0 8px; font-weight: 700; color: var(--wood-dark); }
+.coupon-steps { margin: 0; padding-left: 1.4em; color: var(--text); }
+.coupon-steps li { margin: 4px 0; }
+
+.coupon-note { margin: 14px 4px 2px; font-size: 14px; color: var(--sub); text-align: center; }
+.coupon-note a { display: inline-block; margin-top: 4px; font-weight: 700; }
+
+.coupon-foot { text-align: center; padding: 8px 0 28px; font-size: 14px; }
+.coupon-foot a { color: var(--sub); }
+
+@media (max-width: 380px) {
+  .coupon-row { flex-direction: column; }
+  .coupon-row .btn { min-height: 52px; }
+}
+
+body { min-height: 100vh; }

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>쿠폰 등록 - 몽글 테이머</title>
+<meta name="description" content="몽글 테이머 쿠폰 등록 페이지. 게임의 설정 화면 «쿠폰»에서 이 페이지를 열어 주세요.">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#6B4426">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&family=Noto+Sans+KR:wght@400;700&display=swap">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="coupon.css">
+</head>
+<body>
+<header class="top">
+  <div class="top-in">
+    <a class="brand" href="./">
+      <img src="img/icon.webp" width="36" height="36" alt="">
+      <span data-t="name">몽글 테이머</span>
+    </a>
+    <label class="lang">
+      <span class="sr" data-t="langLabel">언어</span>
+      <select id="lang">
+        <option value="ko">한국어</option>
+        <option value="en">English</option>
+        <option value="ja">日本語</option>
+        <option value="zh-Hant">繁體中文</option>
+      </select>
+    </label>
+  </div>
+</header>
+
+<main id="main" class="coupon">
+  <section class="panel">
+    <h1 data-t="title">쿠폰 등록</h1>
+
+    <form id="form" class="card coupon-form" novalidate hidden>
+      <label for="code" data-t="codeLabel">쿠폰 코드</label>
+      <div class="coupon-row">
+        <input id="code" name="code" type="text" maxlength="64" autocomplete="off" autocapitalize="characters"
+          spellcheck="false" enterkeyhint="send" required data-t-placeholder="codeLabel" placeholder="쿠폰 코드">
+        <button id="send" class="btn" type="submit" data-t="send">등록</button>
+      </div>
+      <p id="msg" class="coupon-msg" role="status" aria-live="polite" data-t="hint">보상은 우편함으로 와요.</p>
+    </form>
+
+    <div id="closed" class="card coupon-closed" hidden>
+      <p id="closed-msg"></p>
+      <ol class="coupon-steps">
+        <li data-t="step1">게임의 사냥 화면에서 왼쪽 위 프로필을 눌러 «설정»을 열어요.</li>
+        <li data-t="step2">«쿠폰» 칸의 «쿠폰 사이트 열기»를 눌러요.</li>
+        <li data-t="step3">열린 이 페이지에서 쿠폰 코드를 넣어요.</li>
+      </ol>
+    </div>
+
+    <p class="coupon-note">
+      <span data-t="note">한 번 열면 30분 동안 쓸 수 있어요. 쿠폰은 계정마다 한 번씩 쓸 수 있어요.</span>
+      <a href="https://discord.gg/vXJQDE6X5e" target="_blank" rel="noopener" data-t="discord">지금 쓸 수 있는 쿠폰은 공식 디스코드에서 볼 수 있어요</a>
+    </p>
+  </section>
+</main>
+
+<footer class="coupon-foot">
+  <a href="https://woosanggyu.github.io/mongle-tamer-policy/support.html" data-t="support">고객지원</a>
+</footer>
+
+<script src="coupon.js"></script>
+</body>
+</html>

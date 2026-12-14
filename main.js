@@ -21,6 +21,7 @@ const FONTS = {
 };
 
 const POLICY = "https://woosanggyu.github.io/mongle-tamer-policy/";
+const DISCORD = "https://discord.gg/vXJQDE6X5e";   // 공식 디스코드 영구 초대 링크(#1079)
 
 const T = {
   en: {
@@ -37,6 +38,7 @@ const T = {
     lead: "Catch cute monsters and build your party! They keep growing while you're away.",
     playSmall: "Android",
     soon: "Coming soon",
+    discordSmall: "Community",
     heroTest: "Android closed test now open",
     testTitle: "Join the Android Closed Test",
     testIntro: "Before the official launch, we're running a closed test on Google Play. Become a tester and play Mongle Tamer before anyone else.",
@@ -78,6 +80,9 @@ const T = {
     guildText: "Join a guild, check in and donate together to level it up. Challenge the guild boss as a team and chat in guild chat.",
     shelterTitle: "Visit Your Friends' Shelters",
     shelterText: "In your Shelter, your monsters soak in the hot spring and take naps. Drop by a friend's Shelter to pet their monsters and sign the guestbook.",
+    discordTitle: "Official Discord",
+    discordText: "Get news and coupons first, and share monster brags and tips with other tamers. Bug reports and suggestions are welcome too.",
+    discordJoin: "Join",
     faqTitle: "FAQ",
     q1: "Is it free to play?",
     a1: `Yes, it's free to download and play. The game includes ads and in-app purchases (including random items). You can see the odds on the <a href="${POLICY}probability.html" target="_blank" rel="noopener">Probability Information</a> page.`,
@@ -92,7 +97,7 @@ const T = {
     q6: "How do I delete my account?",
     a6: `You can delete your account in the game's settings. If you can't use the app, see the <a href="${POLICY}delete.html" target="_blank" rel="noopener">account deletion guide</a>.`,
     q7: "How do I contact you?",
-    a7: `For bug reports and questions, please visit the <a href="${POLICY}support.html#en" target="_blank" rel="noopener">Support</a> page.`,
+    a7: `For bug reports and questions, please visit the <a href="${POLICY}support.html#en" target="_blank" rel="noopener">Support</a> page. You can also post in the bug report and suggestion boards on our <a href="${DISCORD}" target="_blank" rel="noopener">official Discord</a>.`,
     footLabel: "Policies and support",
     privacy: "Privacy Policy",
     terms: "Terms of Service",
@@ -132,6 +137,7 @@ const T = {
     lead: "かわいいモンスターを捕まえて仲間に！放置でも育つモンスター収集RPG",
     playSmall: "Android",
     soon: "近日公開",
+    discordSmall: "公式コミュニティ",
     heroTest: "Androidクローズドテスト実施中",
     testTitle: "Androidクローズドテストに参加しよう",
     testIntro: "正式リリースの前に、Google Playでクローズドテストを行っています。テスターになると、誰よりも早くもんぐるテイマーを遊べます。",
@@ -173,6 +179,9 @@ const T = {
     guildText: "ギルドに入って一緒に出席や寄付をしてギルドを育てましょう。ギルドボスにみんなで挑み、ギルドチャットでおしゃべりもできます。",
     shelterTitle: "フレンドのいこいの場へ",
     shelterText: "いこいの場では、あなたのモンスターたちが温泉に入ったりお昼寝したりします。フレンドのいこいの場に遊びに行って、モンスターをなでたりゲストブックを書いたりしましょう。",
+    discordTitle: "公式Discord",
+    discordText: "最新情報とクーポンをいち早くチェックして、ほかのテイマーとモンスター自慢や攻略を語り合いましょう。不具合報告や要望も受け付けています。",
+    discordJoin: "参加する",
     faqTitle: "よくある質問",
     q1: "無料で遊べますか？",
     a1: `無料でダウンロードして遊べます。ゲーム内に広告とアプリ内課金（ランダム型アイテムを含む）があります。確率は<a href="${POLICY}probability.html" target="_blank" rel="noopener">確率情報</a>で確認できます。`,
@@ -187,7 +196,7 @@ const T = {
     q6: "アカウントを削除したいです。",
     a6: `ゲームの設定からアカウントを削除できます。アプリを使えない場合は<a href="${POLICY}delete.html" target="_blank" rel="noopener">アカウント削除の案内</a>をご覧ください。`,
     q7: "お問い合わせはどこからできますか？",
-    a7: `不具合の報告やお問い合わせは<a href="${POLICY}support.html#ja" target="_blank" rel="noopener">サポート</a>ページをご覧ください。`,
+    a7: `不具合の報告やお問い合わせは<a href="${POLICY}support.html#ja" target="_blank" rel="noopener">サポート</a>ページをご覧ください。<a href="${DISCORD}" target="_blank" rel="noopener">公式Discord</a>の不具合報告・要望掲示板に書き込んでもかまいません。`,
     footLabel: "ポリシーとサポート",
     privacy: "プライバシーポリシー",
     terms: "利用規約",
@@ -227,6 +236,7 @@ const T = {
     lead: "捕捉可愛怪物當夥伴！放著也會成長的放置型收集RPG",
     playSmall: "Android",
     soon: "即將推出",
+    discordSmall: "官方社群",
     heroTest: "Android 封閉測試進行中",
     testTitle: "參加 Android 封閉測試",
     testIntro: "正式上架前，我們正在 Google Play 進行封閉測試。成為測試人員，就能比任何人都早玩到夢咕馴獸師。",
@@ -268,6 +278,9 @@ const T = {
     guildText: "加入公會，一起簽到、捐獻讓公會成長。和夥伴一起挑戰公會首領，也能在公會聊天中交流。",
     shelterTitle: "去好友的小窩玩",
     shelterText: "在小窩裡，你的怪物們會泡溫泉、睡午覺。去好友的小窩摸摸怪物、寫下留言板吧。",
+    discordTitle: "官方 Discord",
+    discordText: "搶先收到最新消息和序號，和其他馴獸師分享怪物與攻略。也歡迎回報錯誤和提出建議。",
+    discordJoin: "加入",
     faqTitle: "常見問題",
     q1: "可以免費玩嗎？",
     a1: `可以免費下載遊玩。遊戲內有廣告和App內購買（含機率型道具）。機率可在<a href="${POLICY}probability.html" target="_blank" rel="noopener">機率資訊</a>查看。`,
@@ -282,7 +295,7 @@ const T = {
     q6: "我想刪除帳號。",
     a6: `可以在遊戲的設定中刪除帳號。無法使用App時，請參考<a href="${POLICY}delete.html" target="_blank" rel="noopener">帳號刪除說明</a>。`,
     q7: "要在哪裡聯絡你們？",
-    a7: `錯誤回報與問題請參考<a href="${POLICY}support.html#zh-Hant" target="_blank" rel="noopener">客服</a>頁面。`,
+    a7: `錯誤回報與問題請參考<a href="${POLICY}support.html#zh-Hant" target="_blank" rel="noopener">客服</a>頁面。也可以在<a href="${DISCORD}" target="_blank" rel="noopener">官方 Discord</a> 的錯誤回報・建議看板留言。`,
     footLabel: "政策與客服",
     privacy: "隱私權政策",
     terms: "使用條款",

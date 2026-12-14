@@ -322,3 +322,25 @@ html[lang="ja"] .logo { font-size: clamp(34px, 9.4vw, 64px); }
   html { scroll-behavior: auto; }
   .logo, .cast img { animation: none; }
 }
+
+/* 공식 디스코드(#1079): 버튼 줄의 디스코드 버튼과 «함께 하면 더 즐거워요» 아래 카드. 색은 디스코드 브랜드 색(#5865F2) */
+.store.discord { background: linear-gradient(#6d78f6, #4752c4); border-color: #c7ccff; box-shadow: 0 3px 0 #2c3384; }
+.community { display: flex; align-items: center; gap: 12px; margin-top: 12px; text-align: left; }
+.community-icon {
+  flex: none; display: grid; place-items: center; width: 56px; height: 56px;
+  color: #fff; background: #5865F2; border-radius: 16px; box-shadow: 0 3px 0 #2c3384;
+}
+.community-icon svg { width: 34px; height: 34px; }
+.community-text { flex: 1; min-width: 0; }
+.community h3 { font-size: 20px; color: var(--wood-dark); }
+.community p { font-size: 15px; margin: 2px 0 0; }
+.join {
+  flex: none; padding: 10px 18px; font: 400 18px/1 var(--title); color: #fff; text-decoration: none;
+  background: linear-gradient(#6d78f6, #4752c4); border: 2px solid #2c3384; border-radius: 12px; box-shadow: 0 3px 0 #2c3384;
+}
+.join:hover { filter: brightness(1.1); }
+.join:active { transform: translateY(2px); box-shadow: 0 1px 0 #2c3384; }
+@media (max-width: 520px) {
+  .community { flex-wrap: wrap; justify-content: center; text-align: center; }
+  .community-text { flex-basis: 100%; }
+}

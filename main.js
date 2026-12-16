@@ -388,8 +388,11 @@ function applyLang(lang) {
     img.alt = t._shots[i] || "";
   });
   // 몬스터 그림은 바로 아래 이름이 설명하므로 alt를 비워 둔다(같은 이름을 두 번 읽지 않게).
+  // 정책 링크: 처리방침은 언어마다 쪽이 있고(#1315), 고객 지원은 한 쪽 안의 언어 앵커다. 나머지는 한국어 한 쪽이다.
   document.querySelectorAll("a[data-policy]").forEach((a) => {
-    a.href = POLICY + a.dataset.policy + (a.dataset.policy === "support.html" ? `#${lang}` : "");
+    const page = a.dataset.policy;
+    const file = page === "privacy.html" && lang !== "ko" ? `privacy.${lang}.html` : page;
+    a.href = POLICY + file + (page === "support.html" ? `#${lang}` : "");
   });
   setVideoLang(lang);
   const sel = document.getElementById("lang");
